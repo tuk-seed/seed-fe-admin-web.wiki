@@ -23,6 +23,7 @@ The Password required should be at least of 8 character long and should also inc
 Examples of required passwords .
 Ali@rep&Rop22.,
  #Super23@-fbi
+
 Strong passwords are crucial for maintaining the security of your online accounts and protecting sensitive information. 
 importance of strong passwords.
 .Prevent unauthorized access: A strong password acts as a barrier against unauthorized individuals trying to gain access to your accounts. It makes it significantly more difficult for hackers or attackers to guess or crack your password and compromise your personal or financial information.
