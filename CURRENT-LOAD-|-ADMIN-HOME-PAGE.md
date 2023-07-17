@@ -15,3 +15,7 @@ On clicking the preview of the current load area in the admin page home screen, 
 
 SEQUENCE DIAGRAM
 [ADMIN.docx](https://github.com/tuk-seed/seed-fe-admin-web/files/12074124/ADMIN.docx)
+
+ADMIN                                              CURRENT LOAD COMPONENT
+  |-------------------- get dynamic data --------------------|           
+  |-------------------return dynamic data--------------------|
