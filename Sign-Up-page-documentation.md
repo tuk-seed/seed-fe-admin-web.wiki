@@ -4,22 +4,33 @@
 # EMAIL: alikheed256@gmail.com
 
 ### INTRODUCTION.
-The admin sign up page is a page that allow administrators to create account and  gain access to the admin pannel. Admins have the privileges  to perform administrative tasks within the system.
+The admin sign up page is a page that allow administrators to create account and  gain access to the admin panel.
+The purpose of an admin sign-up page is to allow authorized individuals to register as administrators and gain access to additional functionality or control over the system. This typically involves providing relevant information such as username, email address, password, and possibly additional details to verify their identity or permissions.
 
 ### Form Registration: 
-Before using gaining access to the admin pannel , the administrator required to fill up the Registration Form which collects necessary information from the administrator to create his /her account.
+Before using gaining access to the admin panel , the administrator required to fill up the Registration Form which collects necessary information from the administrator to create his /her account.
 The Fields include : 
-Full Name: [ Text Input]
-Email Address: [ Text Input]
-Mobile Number: [Text Input]
-Password : [ Password input]
-Confirm Password : [ Password Input]
+Full Name: [ Text Input] ,
+Email Address: [ Text Input],
+Mobile Number: [Text Input],
+Password : [ Password input],
+Confirm Password : [ Password Input],
+
+
 
 ### Password Requirements:
 The Password required should be at least of 8 character long and should also include combination of letters, numbers  and special characters.
 Examples of required passwords .
-Ali@rep&Rop22.
+Ali@rep&Rop22.,
  #Super23@-fbi
+Strong passwords are crucial for maintaining the security of your online accounts and protecting sensitive information. 
+importance of strong passwords.
+.Prevent unauthorized access: A strong password acts as a barrier against unauthorized individuals trying to gain access to your accounts. It makes it significantly more difficult for hackers or attackers to guess or crack your password and compromise your personal or financial information.
+
+.Protect sensitive data: Many online accounts contain sensitive data such as financial details, personal information, or private conversations. A strong password helps safeguard this information from falling into the wrong hands, reducing the risk of identity theft, fraud, or other forms of cybercrime.
+
+.Guard against credential reuse attacks: Using the same password across multiple accounts is dangerous because if one account gets compromised, all other accounts with the same password become vulnerable. Strong, unique passwords for each account prevent credential reuse attacks, where attackers try stolen credentials on various platforms.
+
    
 ### Terms and Conditions:
 This is a checkbox for the administrators containing various terms and conditions that administrators have to read and understand them. 
