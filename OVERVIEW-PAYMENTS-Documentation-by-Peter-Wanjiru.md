@@ -21,13 +21,14 @@ In addition to the energy consumption graph, our payment overview web page prese
 7. The user monitors the daily consumption by reviewing the table
 
 **# Sequence Diagram**
-User Browser            Server
-      |                   |
-      |---- Request------>|
-      |                   |
-      |---- fetch-------->|
-      |                   |
-      |---- recieve------>|
-      |                   |
-      |<--- Content-------|
-      |                   |
+
+`User Browser            Server`
+      `|                   |`
+      `|---- Request------>|`
+      `|                   |`
+      `|---- fetch-------->|`
+      `|                   |`
+      `|---- recieve------>|`
+      `|                   |`
+      `|<--- Content-------|`
+      `|                   |`
