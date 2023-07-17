@@ -1,7 +1,9 @@
-# SCII/02594/2020
-# Philemon Muraya
-# Customer Queue
-Here's a simple sequence diagram for the customer queue module.
+###  SCII/02594/2020
+###  Philemon Muraya
+###  Customer Queue
+Here's a simple sequence diagram for the customer queue module
+
+
              +-----------------+             +----------------+
              |    Customer     |             |   Web-Admin    |
              +-----------------+             +----------------+
@@ -28,8 +30,8 @@ Here's a simple sequence diagram for the customer queue module.
                      |                              |
                      |                              |
 
-_**Below is a simple explanation of how the customer queue sequence diagram above is implemented:**_
-_*******_
+
+Below is a simple explanation of how the customer queue sequence diagram above is implemented:
 
 1.The customer accesses the front web-admin page and initiates a request to join the customer queue.
 2.The customer's request is sent to the web-admin's server, specifically the Request Queue component.
