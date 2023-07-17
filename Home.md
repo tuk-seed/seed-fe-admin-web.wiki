@@ -14,15 +14,12 @@ allows administrators to view and manage transactions made within the system. It
 4. The retrieved transaction data is passed to the view, which generates the HTML markup for the admin transaction page.
 5. The generated HTML, including the transaction details, is sent back to the admin user's web browser as a response.
 6. The admin user's browser renders the received HTML, displaying the admin transaction page on the screen.
-7. The admin user can now view and manage transactions made within the system.
+7. The admin user can now view transactions made within the system.
 8. The admin user may filter or sort the transaction list based on specific criteria, such as date range or transaction type.
 9. The admin user's actions, such as selecting a transaction or initiating an action on a transaction, are sent as requests to the server.
 10. The server routes the requests to the appropriate controller, which handles the requested actions.
 11. The controller processes the admin user's request, updates the transaction data, performs any necessary validations, and communicates with the database or services.
-12. After processing the request, the controller sends a response back to the admin user's browser.
-13. The browser receives the response and updates the admin transaction page accordingly, reflecting the changes made to the transaction data.
-14. If there are any errors or exceptions during the process, appropriate error handling mechanisms should be in place to handle them gracefully.
-The admin user can continue managing transactions, performing additional actions, or navigating to other admin pages as needed.
+
 
 **SEQUENCE DIAGRAM**
 
