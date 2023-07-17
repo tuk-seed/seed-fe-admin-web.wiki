@@ -1,13 +1,12 @@
-
-SCII/00642/2020_SHADRACH AMADI
+SHADRACH AMADI
+SCII/00642/2020
+amadishadrach53@gmail.com
 
 **Admin Transaction Page Documentation**
-
-**Program Flow Description**
-
 The admin transaction page
 allows administrators to view and manage transactions made within the system. It provides a comprehensive overview of transaction details such as the time and date, transaction number, and relevant information. Here's an outline of the program flow on the admin transaction page:
 
+**PROGRAM FLOW**
 1. The admin user accesses the admin transaction page by logging into the application and navigating to the designated URL.
 2. The web server receives the request and routes it to the appropriate controller responsible for handling admin-related actions.
 3. The controller processes the request and retrieves the transaction data from the database or relevant services.
