@@ -5,7 +5,7 @@
 
 ### INTRODUCTION.
 The admin sign up page is a page that allow administrators to create account and  gain access to the admin panel.
-The purpose of an admin sign-up page is to allow authorized individuals to register as administrators and gain access to additional functionality or control over the system. This typically involves providing relevant information such as username, email address, password, and possibly additional details to verify their identity or permissions.
+The purpose of an admin sign-up page is to allow authorized individuals to register as administrators and gain access to additional functionality or control over the system.
 
 ### Form Registration: 
 Before using gaining access to the admin panel , the administrator required to fill up the Registration Form which collects necessary information from the administrator to create his /her account.
@@ -26,9 +26,8 @@ Ali@rep&Rop22.,
 
 Strong passwords are crucial for maintaining the security of your online accounts and protecting sensitive information. 
 importance of strong passwords.
-.Prevent unauthorized access: A strong password acts as a barrier against unauthorized individuals trying to gain access to your accounts. It makes it significantly more difficult for hackers or attackers to guess or crack your password and compromise your personal or financial information.
-
-.Protect sensitive data: Many online accounts contain sensitive data such as financial details, personal information, or private conversations. A strong password helps safeguard this information from falling into the wrong hands, reducing the risk of identity theft, fraud, or other forms of cybercrime.
+.Prevent unauthorized access
+.Protect sensitive data.
    
 ### Terms and Conditions:
 This is a checkbox for the administrators containing various terms and conditions that administrators have to read and understand them. 
@@ -40,7 +39,7 @@ This is a button where once all the required fields are filled correctly, admini
 ### Confirmation:
 This is the sector that display a confirmation message upon successful registration ,and it informs the administrator that his or her account  has been created.Its also provide instructions on what do do next , like logging in or contacting support for assistance Incase of any issue.
 
-Login Option.
+### Login Option.
 This is the Option for administrators who already have accounts  to login instead of signing up again.
 
 
