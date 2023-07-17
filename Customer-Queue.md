@@ -1,6 +1,6 @@
-###  SCII/02594/2020
-###  Philemon Muraya
-###  Customer Queue
+**SCII/02594/2020**
+**Philemon Muraya**
+**Customer Queue**
 Here's a simple sequence diagram for the customer queue module
 
 
