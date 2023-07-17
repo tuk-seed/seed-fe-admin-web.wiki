@@ -29,9 +29,6 @@ importance of strong passwords.
 .Prevent unauthorized access: A strong password acts as a barrier against unauthorized individuals trying to gain access to your accounts. It makes it significantly more difficult for hackers or attackers to guess or crack your password and compromise your personal or financial information.
 
 .Protect sensitive data: Many online accounts contain sensitive data such as financial details, personal information, or private conversations. A strong password helps safeguard this information from falling into the wrong hands, reducing the risk of identity theft, fraud, or other forms of cybercrime.
-
-.Guard against credential reuse attacks: Using the same password across multiple accounts is dangerous because if one account gets compromised, all other accounts with the same password become vulnerable. Strong, unique passwords for each account prevent credential reuse attacks, where attackers try stolen credentials on various platforms.
-
    
 ### Terms and Conditions:
 This is a checkbox for the administrators containing various terms and conditions that administrators have to read and understand them. 
