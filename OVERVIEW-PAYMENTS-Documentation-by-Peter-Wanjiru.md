@@ -22,13 +22,15 @@ In addition to the energy consumption graph, our payment overview web page prese
 
 **# Sequence Diagram**
 
-`User Browser            Server`
-      `|                   |`
-      `|---- Request------>|`
-      `|                   |`
-      `|---- fetch-------->|`
-      `|                   |`
-      `|---- recieve------>|`
-      `|                   |`
-      `|<--- Content-------|`
-      `|                   |`
+> User Browser            Server
+>       |                   |
+>       |---- Request------>|
+>       |                   |
+>       |---- fetch-------->|
+>       |                   |
+>       |---- recieve------>|
+>       |                   |
+>       |<--- Content-------|
+>       |                   |
+> ***
+
