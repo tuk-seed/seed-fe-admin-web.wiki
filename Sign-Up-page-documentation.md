@@ -9,11 +9,11 @@ The admin sign up page is a page that allow administrators to create account and
 ### Form Registration: 
 Before using gaining access to the admin pannel , the administrator required to fill up the Registration Form which collects necessary information from the administrator to create his /her account.
 The Fields include : 
-I.	Full Name: [ Text Input]
-II.	Email Address: [ Text Input]
-III.	Mobile Number: [Text Input]
-IV.	Password : [ Password input]
-V.	Confirm Password : [ Password Input]
+ .Full Name: [ Text Input]
+.Email Address: [ Text Input]
+.Mobile Number: [Text Input]
+.Password : [ Password input]
+.Confirm Password : [ Password Input]
 
 ### Password Requirements:
 The Password required should be at least of 8 character long and should also include combination of letters, numbers  and special characters.
