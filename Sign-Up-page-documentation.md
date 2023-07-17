@@ -1,5 +1,5 @@
 
-# NAME:KHAMISI ALI
+# NAME:Khamisi Ali
 # ADM:SCII/00648/2020
 # EMAIL: alikheed256@gmail.com
 
@@ -9,17 +9,17 @@ The admin sign up page is a page that allow administrators to create account and
 ### Form Registration: 
 Before using gaining access to the admin pannel , the administrator required to fill up the Registration Form which collects necessary information from the administrator to create his /her account.
 The Fields include : 
- .Full Name: [ Text Input]
-.Email Address: [ Text Input]
-.Mobile Number: [Text Input]
-.Password : [ Password input]
-.Confirm Password : [ Password Input]
+Full Name: [ Text Input]
+Email Address: [ Text Input]
+Mobile Number: [Text Input]
+Password : [ Password input]
+Confirm Password : [ Password Input]
 
 ### Password Requirements:
 The Password required should be at least of 8 character long and should also include combination of letters, numbers  and special characters.
 Examples of required passwords .
-    . Ali@rep&Rop22.
-    . #Super23@-fbi
+Ali@rep&Rop22.
+ #Super23@-fbi
    
 ### Terms and Conditions:
 This is a checkbox for the administrators containing various terms and conditions that administrators have to read and understand them. 
