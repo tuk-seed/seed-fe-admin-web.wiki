@@ -73,3 +73,47 @@ Admin Browser        Web Server           Database/Services
       |      Result       |                       |
       |<------------------|                       |
       |                   |                       |
+
+User Browser       Web Server
+      |                   |
+      |   Request:        |
+      |   Login           |
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Logged in       |
+      |<------------------|
+      |                   |
+      |   Request:        |
+      |   Click "Transactions"|
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Transactions page displayed|
+      |<------------------|
+      |                   |
+      |   Request:        |
+      |   Filter transactions|
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Transactions filtered|
+      |<------------------|
+      |                   |
+      |   Request:        |
+      |   View transaction details|
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Transaction details displayed|
+      |<------------------|
+      |                   |
+      |   Request:        |
+      |   Export transaction data|
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Transaction data exported|
+      |<------------------|
+      |                   |
+
