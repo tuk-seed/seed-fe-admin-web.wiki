@@ -19,7 +19,7 @@ When user clicks on a message the full message content is retrieved from the ser
 5. COMPOSING AND SENDING MESSAGES
 User may have the option to compose new messages by clicking the compose button. The application opens a message composing window allowing the user to write the message.
 
-FEATURES
+ FEATURES
 
 1.Message Listing: displays a list of messages, showing essential details like sender, subject etc.
 2.Message viewing: User can click the message to view its full content.
