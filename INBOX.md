@@ -27,3 +27,22 @@ User may have the option to compose new messages by clicking the compose button.
       User can click the message to view its full content.
 3. ## Compose and send: 
       User can compose new messages, specify recipients and a subject and write the message body.
+
+# SEQUENCE DIAGRAM
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![inbox](https://github.com/tuk-seed/seed-fe-admin-web/assets/104443397/bf88bc24-a45d-4ff0-8ed9-da3c41456837)
