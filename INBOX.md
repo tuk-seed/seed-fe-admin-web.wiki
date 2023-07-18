@@ -4,10 +4,10 @@ This module enables the user to deliver personalized messages in real time based
 
 # PROGRAM FLOW
 
-1.## USER LOGIN
+1. ## USER LOGIN
  User logs in to the app using their credentials. If they are valid user gains access to their account and the inbox feature.
 
-2.## RETRIEVING INBOX DATA
+2. ## RETRIEVING INBOX DATA
 Once logged in the application fetches the user's inbox data from the server.
 
 3. ## DISPLAYING INBOX MESSAGES
