@@ -1,18 +1,26 @@
-**TITLE: Inbox  AUTHOR: Mansour Salim EMAIL: mansur.s.daya@gmail.com **
-**# INTRODUCTION**
-****This module enables the user to deliver personalized messages in real time based on the actions they perform on the website .These messages are stacked under the web inbox window, and user can access them later.**
+TITLE: Inbox  AUTHOR: Mansour Salim EMAIL: mansur.s.daya@gmail.com 
+# INTRODUCTION
+This module enables the user to deliver personalized messages in real time based on the actions they perform on the website .These messages are stacked under the web inbox window, and user can access them later.
 
-**# PROGRAM FLOW**
+# PROGRAM FLOW
 
-**1.USER LOGIN**
-**### User logs in to the app using their credentials. If they are valid user gains access to their account and the inbox feature.**
-**2.RETRIEVING INBOX DATA**
-**### Once logged in the application fetches the user's inbox data from the server.**
-**3. DISPLAYING INBOX MESSAGES**
-**### Shows messages summaries including sender, subject, timestamps and a snippet of the massage content.**
-**4. READING MESSAGE**
-**### When user clicks on a message the full message content is retrieved from the server.**
-**5. COMPOSING AND SENDING MESSAGES**
-**### User may have the option to compose new messages by clicking the compose button. The application opens a message composing window allowing the user to write the message.**
+1.USER LOGIN
+ User logs in to the app using their credentials. If they are valid user gains access to their account and the inbox feature.
 
-**# FEATURES**
+2.RETRIEVING INBOX DATA
+Once logged in the application fetches the user's inbox data from the server.
+
+3. DISPLAYING INBOX MESSAGES
+Shows messages summaries including sender, subject, timestamps and a snippet of the massage content.
+
+4. READING MESSAGE
+When user clicks on a message the full message content is retrieved from the server.
+
+5. COMPOSING AND SENDING MESSAGES
+User may have the option to compose new messages by clicking the compose button. The application opens a message composing window allowing the user to write the message.
+
+FEATURES
+
+1.Message Listing: displays a list of messages, showing essential details like sender, subject etc.
+2.Message viewing: User can click the message to view its full content.
+3. Compose and send: User can compose new messages, specify recipients and a subject and write the message body.
