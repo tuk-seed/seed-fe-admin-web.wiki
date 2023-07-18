@@ -18,7 +18,7 @@ allows administrators to view and manage transactions made within the system. It
 
 **SEQUENCE DIAGRAM**
 
-![SEQUENCE DIAGRAM](https://github.com/tuk-seed/seed-fe-admin-web/assets/104515356/19715ca5-7103-4cd5-bb6e-7062dd8e5160)
+![SEQUENCE DIAGRAM2](https://github.com/tuk-seed/seed-fe-admin-web/assets/104515356/9c9e6313-b30e-499e-a1b4-47561909afb3)
 
 
 
