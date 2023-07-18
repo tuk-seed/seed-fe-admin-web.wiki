@@ -1,4 +1,4 @@
-TITLE: Inbox  AUTHOR: Mansour Salim EMAIL: mansur.s.daya@gmail.com 
+TITLE: Inbox  AUTHOR: Mansour Salim-SCII/00623/2020  EMAIL: mansur.s.daya@gmail.com 
 # INTRODUCTION
 This module enables the user to deliver personalized messages in real time based on the actions they perform on the website .These messages are stacked under the web inbox window, and user can access them later.
 
