@@ -14,5 +14,6 @@ The admin login page is a specialized login page designed for administrators or 
 ***
 Description on the Textboxes- To guide the user on what to input in them.
 ### Sequential Chart 
-[Admin Login Page SCII_02157_2020.txt](https://github.com/tuk-seed/seed-fe-admin-web/files/12073974/Admin.Login.Page.SCII_02157_2020.txt)
-![Admin Login Page SCII_02157_2020](https://github.com/tuk-seed/seed-fe-admin-web/assets/75451735/f0169a1f-20eb-4836-b34f-4f9cea033731)
+[Admin Login Page SCII_02157_2020.txt](https://github.com/tuk-seed/seed-fe-admin-web/files/12081189/Admin.Login.Page.SCII_02157_2020.txt)
+![Admin Login Page SCII_02157_2020](https://github.com/tuk-seed/seed-fe-admin-web/assets/75451735/d701cec5-1d86-44df-b268-f8a24e4ff861)
+
