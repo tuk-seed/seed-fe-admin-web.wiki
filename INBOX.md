@@ -33,6 +33,35 @@ User may have the option to compose new messages by clicking the compose button.
 
 
 
+User            Admin           Messaging System
+ |                |                     |
+ |                |                     |
+ |                |                     |
+ |                |                     |
+ |                |                     |
+ |                |      Select User    |
+ |                |------------------->|
+ |                |                     |
+ |                |    Display Users    |
+ |                |<--------------------|
+ |                |                     |
+ |  Select User   |                     |
+ |--------------->|                     |
+ |                |                     |
+ |  Compose Msg   |                     |
+ |--------------->|                     |
+ |                |   Compose Message   |
+ |                |-------------------->|
+ |                |                     |
+ |                |   Message Created   |
+ |                |<--------------------|
+ |                |                     |
+ |  Send Message  |                     |
+ |--------------->|                     |
+ |                |   Message Sent      |
+ |                |-------------------->|
+ |                |                     |
+ |                |                     |
 
 
 
@@ -45,4 +74,4 @@ User may have the option to compose new messages by clicking the compose button.
 
 
 
-![inbox](https://github.com/tuk-seed/seed-fe-admin-web/assets/104443397/bf88bc24-a45d-4ff0-8ed9-da3c41456837)
+
