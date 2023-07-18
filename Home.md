@@ -24,53 +24,48 @@ allows administrators to view and manage transactions made within the system. It
 
 **SEQUENCE DIAGRAM**
 
-Admin Browser        Web Server           Database/Services
-      |                   |                       |
-      |  Request:         |                       |
-      |  GET /admin/      |                       |
-      |  transactions    |                       |
-      |------------------>|                       |
-      |                   |                       |
-      |                   |   Retrieve data       |
-      |                   |<----------------------|
-      |                   |                       |
-      |                   |   Generate HTML       |
-      |                   |---------------------->|
-      |                   |                       |
-      |     HTML Markup   |                       |
-      |<------------------|                       |
-      |                   |                       |
-      |    Render HTML    |                       |
-      |------------------>|                       |
-      |                   |                       |
-      |   User Interaction|                       |
-      |                   |                       |
-      |    Filter/Sort    |                       |
-      |     Transactions  |                       |
-      |------------------>|                       |
-      |                   |                       |
-      |   Transaction     |                       |
-      |      Actions:     |                       |
-      |   Select/Delete/  |                       |
-      |   Update          |                       |
-      |------------------>|                       |
-      |                   |                       |
-      |                   |   Process Actions     |
-      |                   |---------------------->|
-      |                   |                       |
-      |                   |   Update Database     |
-      |                   |---------------------->|
-      |                   |                       |
-      |                   |   Validate Actions    |
-      |                   |---------------------->|
-      |                   |                       |
-      |                   |       Update          |
-      |                   |       HTML            |
-      |                   |<----------------------|
-      |                   |                       |
-      |    Response:      |                       |
-      |   Transaction     |                       |
-      |      Result       |                       |
-      |<------------------|                       |
-      |                   |                       |
+User Browser       Web Server
+      |                   |
+      |   Request:        |
+      |   Login           |
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Logged in       |
+      |<------------------|
+      |                   |
+      |   Request:        |
+      |   Click "Transactions"|
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Transactions page displayed|
+      |<------------------|
+      |                   |
+      |   Request:        |
+      |   Filter transactions|
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Transactions filtered|
+      |<------------------|
+      |                   |
+      |   Request:        |
+      |   View transaction details|
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Transaction details displayed|
+      |<------------------|
+      |                   |
+      |   Request:        |
+      |   Export transaction data|
+      |------------------>|
+      |                   |
+      |   Response:       |
+      |   Transaction data exported|
+      |<------------------|
+      |                   |
+
+
 
