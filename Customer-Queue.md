@@ -4,6 +4,8 @@
 
 **Customer Queue**
 
+**email:murayaphilemon@gmail.com**
+
 Here's a simple sequence diagram for the customer queue module
 
 
