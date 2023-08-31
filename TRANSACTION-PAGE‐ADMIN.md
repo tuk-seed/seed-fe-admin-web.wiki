@@ -26,6 +26,5 @@ The Admin transaction page allows administrators to view and manage transactions
 
 
 **SEQUENCE DIAGRAM**
-![TRANSACTIONPAGE](https://github.com/tuk-seed/seed-fe-admin-web/assets/104515356/927f4143-f6dd-4cd3-9ab6-ac0f60871cf6)
-
+![TRANSACTION](https://github.com/tuk-seed/seed-fe-admin-web/assets/104515356/3f53a85e-f4f1-444e-b8ab-bfadb079bfdb)
 
