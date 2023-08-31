@@ -16,4 +16,10 @@ Description on the Textboxes- To guide the user on what to input in them.
 ### Sequential Chart 
 [Admin Login Page SCII_02157_2020.txt](https://github.com/tuk-seed/seed-fe-admin-web/files/12081189/Admin.Login.Page.SCII_02157_2020.txt)
 ![Admin Login Page SCII_02157_2020](https://github.com/tuk-seed/seed-fe-admin-web/assets/75451735/d701cec5-1d86-44df-b268-f8a24e4ff861)
+### UseCase Diagram 
+![Login Use Case diagram](https://github.com/tuk-seed/seed-fe-admin-web/assets/75451735/fffadfbc-50e5-4692-8e84-d74fbe954015)
+![image](https://github.com/tuk-seed/seed-fe-admin-web/assets/75451735/124bfd57-a09d-4b59-b19e-792a1350b8a8)
 
+###FlowChart
+
+<img width="326" alt="SCII-02157-2020 Flowchart_AdminPage" src="https://github.com/tuk-seed/seed-fe-admin-web/assets/75451735/d329ed51-e777-40e0-8d8d-8d4103091a90">
