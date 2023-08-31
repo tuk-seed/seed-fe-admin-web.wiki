@@ -2,20 +2,55 @@ Levy Ongulo
 levyfrank71@gmail.com
 SCII/00645/2020
 
-INTRODUCTION
-The current load area allows the administrator to view the devices that are connected to the system at any given time.
-Its other features include:
-1. Device name
-2. Device owner
-3. Charge percentage as of that time
-4. Remaining charge time till full
+Introduction:
+The current load area feature grants administrators real-time visibility into the devices connected to the system. It offers essential information including:
 
-PROGRAM FLOW
-On clicking the preview of the current load area in the admin page home screen, the full list of devices with all the earlier stated features is clearly visible to the administrator(that is device name, owner, charge percentage, and remaining charge time)
+- Device name
+- Device owner
+- Current charge percentage
+- Estimated time remaining until full charge
 
-SEQUENCE DIAGRAM
-[ADMIN.docx](https://github.com/tuk-seed/seed-fe-admin-web/files/12074124/ADMIN.docx)
+Program Flow:
+When the administrator accesses the admin page home screen, they can interact with the preview of the current load area. By clicking on it, a comprehensive list of connected devices is presented, showcasing the previously mentioned attributes (device name, owner, charge percentage, and remaining charge time).
 
-ADMIN                                 CURRENT LOAD COMPONENT
-  |------------ get dynamic data ------------|           
-  |-----------return dynamic data------------|
+Sequence Diagram:
+
+Process description;
+Participant Admin
+Participant System
+
+Admin->System: Access admin page home screen
+System->Admin: Display home screen
+
+Admin->System: Click on current load area preview
+System->System: Retrieve real-time device data
+System->Admin: Display list of connected devices
+
+         +-----------------+             +----------------+
+         |     ADMIN       |             |     SYSTEM     |
+         +-----------------+             +----------------+
+                 |                              |
+                 |                              |
+                 |                              |
+                 |      access admin page       |
+                 |         home screen          |
+                 |----------------------------->|
+                 |                              |
+                 |                              |
+                 |                              |
+                 |    display home screen       |
+                 |<-----------------------------|
+                 |                              |
+                 |                              |
+                 |                              |
+                 |  Click on current load area  |
+                 |             preview          |
+                 |----------------------------->|
+                 |                              |
+                 |                              |
+                 |                              |
+                 |       Display list of        |
+                 |       connected devices      |
+                 |<-----------------------------|
+                 |                              |
+                 |                              |
