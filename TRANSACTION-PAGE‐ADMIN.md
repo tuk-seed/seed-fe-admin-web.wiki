@@ -5,6 +5,7 @@ SCII/00642/2020
 amadishadrach53@gmail.com
 
 **Admin Transaction Page Documentation**
+
 **Introduction**
 
 The Admin transaction page allows administrators to view and manage transactions made within the system. It provides a comprehensive overview of transaction details such as the time and date, transaction number, and relevant information. Here's an outline of the program flow on the admin transaction page:
@@ -25,6 +26,6 @@ The Admin transaction page allows administrators to view and manage transactions
 
 
 **SEQUENCE DIAGRAM**
-![TRANSACTION SEQUENCE DIAGRAM](https://github.com/tuk-seed/seed-fe-admin-web/assets/104515356/fd94fcd5-7986-4cab-a793-35b9a938e11b)
+![TRANSACTIONPAGE](https://github.com/tuk-seed/seed-fe-admin-web/assets/104515356/927f4143-f6dd-4cd3-9ab6-ac0f60871cf6)
 
 
