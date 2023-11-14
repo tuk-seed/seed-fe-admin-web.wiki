@@ -53,4 +53,7 @@ This is the Option for administrators who already have accounts  to login instea
 ![use case](https://github.com/tuk-seed/seed-fe-admin-web/assets/105273513/3e16583c-b374-4b00-bbc2-d56350418d14)
 
 ## flowchart diagram!
-![sign up page](https://github.com/tuk-seed/seed-fe-admin-web/assets/105273513/dd4bf840-0c81-4040-8157-02d33fa4268c)
+![](Sign up.png)
+![Sign up](https://github.com/tuk-seed/seed-fe-admin-web/assets/105273513/0235d030-7a3d-44a4-b990-0b0c167e5fdb)
+
+
