@@ -40,7 +40,7 @@ User may have the option to compose new messages by clicking the compose button.
 ![image](https://github.com/tuk-seed/seed-fe-admin-web/assets/104443397/07b6f41c-33a1-4b2c-80bb-1e9b0c8e898a)
 
 
-##USE CASE DIAGRAM
+#USE CASE DIAGRAM
 
 
 ![usecase diagram](https://github.com/tuk-seed/seed-fe-admin-web/assets/104443397/050eace1-6193-412d-b75a-65dfcf955f49)
