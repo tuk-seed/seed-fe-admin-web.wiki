@@ -43,7 +43,6 @@ User may have the option to compose new messages by clicking the compose button.
 ##USE CASE DIAGRAM
 
 
-
 ![usecase diagram](https://github.com/tuk-seed/seed-fe-admin-web/assets/104443397/050eace1-6193-412d-b75a-65dfcf955f49)
 
 
