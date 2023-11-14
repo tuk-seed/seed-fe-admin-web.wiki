@@ -40,10 +40,10 @@ User may have the option to compose new messages by clicking the compose button.
 ![image](https://github.com/tuk-seed/seed-fe-admin-web/assets/104443397/07b6f41c-33a1-4b2c-80bb-1e9b0c8e898a)
 
 
-#USE CASE DIAGRAM
+##USE CASE DIAGRAM
 
 
-# FLOWCHART
+## FLOWCHART
 ![flowchart inbox](https://github.com/tuk-seed/seed-fe-admin-web/assets/104443397/7900429a-b6f8-4daa-8d16-0a5e96407162)
 
 
