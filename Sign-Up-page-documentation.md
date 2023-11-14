@@ -50,10 +50,12 @@ This is the Option for administrators who already have accounts  to login instea
 ![sequence](https://github.com/tuk-seed/seed-fe-admin-web/assets/105273513/e78a7531-7d65-4713-9c79-e79eaf2ac17a)
 
 ## use case diagram!
-![use case](https://github.com/tuk-seed/seed-fe-admin-web/assets/105273513/b0f01ff8-592d-4ddd-bc63-10bd3fd5a144)
+![use case](https://github.com/tuk-seed/seed-fe-admin-web/assets/105273513/690e32d9-faf8-4734-b832-9462abb8a28f)
+
+
 
 ## flowchart diagram!
-![](Sign up.png)
-![Sign up](https://github.com/tuk-seed/seed-fe-admin-web/assets/105273513/0235d030-7a3d-44a4-b990-0b0c167e5fdb)
+
+![Sign up](https://github.com/tuk-seed/seed-fe-admin-web/assets/105273513/83951e53-4704-4cd5-9248-322a15c8c845)
 
 
